@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "privacy checker",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "privacy checker",
   "permissions": [
     "storage",
@@ -27,7 +27,8 @@
       "js": [
         "content.js"
       ],
-      "run_at": "document_idle"
+      "all_frames": true,
+      "run_at": "document_start"
     }
   ]
 }

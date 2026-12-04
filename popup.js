@@ -6,8 +6,8 @@ const toggle = document.getElementById('toggle');
 
 function render(enabled) {
   status.textContent = enabled
-    ? 'The site indicator is enabled.'
-    : 'The site indicator is disabled.';
+    ? 'Protection is on (reload open tabs to apply).'
+    : 'Protection is off.';
   toggle.textContent = enabled ? 'Turn off' : 'Turn on';
   toggle.disabled = false;
 }
