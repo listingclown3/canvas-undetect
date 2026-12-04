@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simple Site Helper</title>
+    <style>
+      body {
+        box-sizing: border-box;
+        color: #202124;
+        font: 14px/1.45 system-ui, sans-serif;
+        margin: 0;
+        padding: 16px;
+        width: 260px;
+      }
+
+      h1 {
+        font-size: 16px;
+        margin: 0 0 8px;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      button {
+        background: #1a73e8;
+        border: 0;
+        border-radius: 4px;
+        color: white;
+        cursor: pointer;
+        font: inherit;
+        padding: 8px 12px;
+        width: 100%;
+      }
+
+      button:focus-visible {
+        outline: 2px solid #174ea6;
+        outline-offset: 2px;
+      }
+
+      #site {
+        color: #5f6368;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Simple Site Helper</h1>
+    <p id="status" role="status">Loading…</p>
+    <p id="site"></p>
+    <button id="toggle" type="button" disabled>Loading…</button>
+    <script src="popup.js"></script>
+  </body>
+</html>
