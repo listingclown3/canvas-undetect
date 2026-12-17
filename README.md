@@ -12,6 +12,17 @@ website anti focus tool, that just HAPPENS to bypass canvas and well i guess edp
 5. go to the extension, and click "Turn On"
 6. Reload the page and you should be good
 
+# how does it work?
+* **canvas-lms** is open source so look at their source code on how they detect for things, and just be extra careful on what they look for
+
+* typically it detects **window unfocus events** amonst other things, so if you just cover those things you should be good
+
+* because you are able to **block** these events it can't detect you
+
+* however, if canvas has like service workers or something that report your activity, the entire extension becomes **bunk** because the extension can't bypass that (i think)
+
+stay curious!
+
 # Check out my other projects if you like what I do!
 website: [https://chrisccluk.live/](https://chrisccluk.live/)
 
