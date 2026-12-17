@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "inphox autograding",
+  "name": "sublimal cheese",
   "version": "3.2.0",
-  "description": "autograding extension for inphox",
+  "description": "simply delectable!",
   "permissions": [
     "storage",
     "scripting"
@@ -23,7 +23,7 @@
   "action": {
     "default_icon": "icon.png",
     "default_popup": "popup.html",
-    "default_title": "inphox autograding"
+    "default_title": "subliminal cheese"
   },
   "content_scripts": [
     {
